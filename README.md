@@ -5,7 +5,7 @@
 <br><br>
 
 
-**Applied AI Developer working on open-source LLM applications.**
+**AI Automation Specialist · Agent Developer · Product Builder**
 
 `Python` · `TypeScript` · `MCP` · `RAG` · `Tool Calling` · `LLM Evaluation`
 
