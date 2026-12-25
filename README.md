@@ -1,12 +1,3 @@
-<img width="800" height="" alt="banner_slowest" src="https://github.com/user-attachments/assets/386e2cd3-f226-4d91-94fe-5628218d7f10" />
+<picture><source media="(prefers-color-scheme: light)" srcset="images/header-light.png"><img src="images/header-dark.png" width="100%" alt="Agents that do what they’re told"></picture>
 
-<a href="https://github.com/KazKozDev/WebOperator"><img width="400" alt="WebOperator, an AI browser agent for Chrome: tell your browser what to do" src="images/weboperator.png"></a><a href="https://github.com/KazKozDev/rafi"><img width="400" alt="Rafi, an AI voice agent for macOS: you talk, your Mac moves. This is vibe riding." src="images/rafi.png"></a>
-
-<br><br>
-
-
-**AI Automation Specialist · Agent Developer · Product Builder**
-
-`Python` · `TypeScript` · `MCP` · `RAG` · `Tool Calling` · `LLM Evaluation`
-
-
+<a href="https://github.com/KazKozDev/WebOperator"><picture><source media="(prefers-color-scheme: light)" srcset="images/card-weboperator-light.png"><img src="images/card-weboperator-dark.png" width="49%" alt="WebOperator, a browser agent for Chrome"></picture></a>&nbsp;<a href="https://github.com/KazKozDev/rafi"><picture><source media="(prefers-color-scheme: light)" srcset="images/card-rafi-light.png"><img src="images/card-rafi-dark.png" width="49%" alt="Rafi, a voice agent for macOS"></picture></a>
