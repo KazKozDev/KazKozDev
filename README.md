@@ -1,6 +1,6 @@
 ### Agents that do what they’re told
 
-<picture><source media="(prefers-color-scheme: light)" srcset="images/divider-light.png"><img src="images/divider-dark.png" width="100%" alt=""></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/divider-wave-light.png"><img src="images/divider-wave-dark.png" width="100%" alt=""></picture>
 
 <a href="https://github.com/KazKozDev/WebOperator"><picture><source media="(prefers-color-scheme: light)" srcset="images/project-weboperator-light.png"><img src="images/project-weboperator-dark.png" width="50%" alt="WebOperator, a browser agent for Chrome"></picture></a><a href="https://github.com/KazKozDev/rafi"><picture><source media="(prefers-color-scheme: light)" srcset="images/project-rafi-light.png"><img src="images/project-rafi-dark.png" width="50%" alt="Rafi controls your Mac by voice"></picture></a>
 
